@@ -9,8 +9,14 @@ import {
 
 export const navItems = [
   {
-    label: "Overview",
+    label: "Home",
     to: "/",
+    icon: LayoutDashboard,
+    description: "Landing Page",
+  },
+  {
+    label: "Overview",
+    to: "/dashboard",
     icon: LayoutDashboard,
     description: "System snapshot and quick actions",
   },

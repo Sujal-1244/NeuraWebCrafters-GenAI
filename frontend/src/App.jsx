@@ -7,6 +7,7 @@ import Graph from "./pages/Graph";
 import Flowchart from "./pages/Flowchart";
 import Chat from "./pages/Chat";
 import BlastRadius from "./pages/BlastRadius";
+import Landing from "./pages/Landing";
 
 export default function App() {
   return (
@@ -14,7 +15,8 @@ export default function App() {
       <UpdateProvider>
         <AppShell>
           <Routes>
-            <Route path="/" element={<Dashboard />} />
+            <Route path="/" element={<Landing />} />
+            <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/upload" element={<Upload />} />
             <Route path="/graph" element={<Graph />} />
             <Route path="/flowchart" element={<Flowchart />} />
